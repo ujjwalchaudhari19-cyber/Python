@@ -1,2 +1,28 @@
-__pycache__
-!.py
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+*/venvs/
+
+# pytest
+.pytest_cache/
+
+# Type checkers / tooling caches
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables / secrets
+.env
+
+# OS-generated junk
+.DS_Store
+Thumbs.db
+
+# Editor-specific
+.vscode/
+*.swp

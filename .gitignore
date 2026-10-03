@@ -26,3 +26,7 @@ Thumbs.db
 # Editor-specific
 .vscode/
 *.swp
+
+#files to be exclude
+*.txt
+package-lock.json

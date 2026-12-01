@@ -26,6 +26,7 @@ Thumbs.db
 # Editor-specific
 .vscode/
 *.swp
+*.env
 
 #files to be exclude
 *.txt

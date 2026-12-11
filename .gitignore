@@ -31,3 +31,4 @@ Thumbs.db
 #files to be exclude
 *.txt
 package-lock.json
+after.csv
